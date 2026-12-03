@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/anita-patience-592740387"><img src="https://img.shields.io/badge/LinkedIn-Connect-2dd4bf?style=for-the-badge&labelColor=0f1a2b&logo=linkedin&logoColor=2dd4bf" alt="LinkedIn"></a>
   <a href="https://github.com/Kanzapatience/Primebank"><img src="https://img.shields.io/badge/Flagship-PrimeBank-f5b041?style=for-the-badge&labelColor=0f1a2b&logo=postgresql&logoColor=f5b041" alt="PrimeBank project"></a>
+  <a href="https://github.com/Kanzapatience/marketing-attribution-project"><img src="https://img.shields.io/badge/Latest-Marketing%20Attribution-a78bfa?style=for-the-badge&labelColor=0f1a2b&logo=googleanalytics&logoColor=a78bfa" alt="Marketing attribution project"></a>
   <a href="https://github.com/Kanzapatience?tab=repositories"><img src="https://img.shields.io/badge/Projects-Browse-8fd3a0?style=for-the-badge&labelColor=0f1a2b&logo=github&logoColor=8fd3a0" alt="Repositories"></a>
 </p>
 
@@ -12,11 +13,12 @@
 
 ## About me
 
-I'm **Patience**, a **business intelligence and data analyst** who turns raw, messy data into validated warehouses, predictive models and Power BI dashboards that answer real business questions. My focus is **credit risk, fraud and customer analytics**: finding the few numbers that change a decision, and proving they hold up.
+I'm **Patience**, a **business intelligence and data analyst** who turns raw, messy data into validated warehouses, predictive models and Power BI dashboards that answer real business questions. My focus is **credit risk, fraud, customer and marketing analytics**: finding the few numbers that change a decision, and proving they hold up.
 
 - 🔍 **Currently:** building out my portfolio, with more projects on the way
-- 🏦 **Latest work:** an end-to-end banking analytics platform covering credit risk, fraud and customer segmentation
-- 💬 **Ask me about:** SQL data-quality checks, credit scorecards, fraud rules and DAX
+- 📈 **Latest work:** a marketing attribution and budget model that reconciles Google Ads, Meta Ads and GA4 to show what paid media really earns
+- 🏦 **Flagship:** an end-to-end banking analytics platform covering credit risk, fraud and customer segmentation
+- 💬 **Ask me about:** SQL data-quality checks, credit scorecards, fraud rules, multi-touch attribution and DAX
 - 🤝 **Open to:** business intelligence, data analyst and risk analytics roles
 
 <br>
@@ -24,12 +26,12 @@ I'm **Patience**, a **business intelligence and data analyst** who turns raw, me
 ## Tech stack
 
 <p align="center">
-  <img src="assets/stack.svg" alt="Data and SQL: PostgreSQL, SQL, star schema, data quality. Analysis and ML: Python, pandas, scikit-learn, statistics. BI and delivery: Power BI, DAX, Excel, Git." width="100%">
+  <img src="assets/stack.svg" alt="Data and SQL: PostgreSQL, SQL, star schema, data quality, DuckDB, BigQuery. Analysis and ML: Python, pandas, scikit-learn, statistics, SciPy, attribution modelling. BI and delivery: Power BI, DAX, Excel, Git, Power Query, client memos." width="100%">
 </p>
 
 <br>
 
-## Featured project
+## Project highlights
 
 <p align="center">
   <a href="https://github.com/Kanzapatience/Primebank"><img src="assets/primebank.svg" alt="PrimeBank Financial Analytics Platform: credit risk, fraud and customer analytics on 2.5 million rows, from PostgreSQL to Power BI" width="100%"></a>
@@ -79,7 +81,50 @@ I'm **Patience**, a **business intelligence and data analyst** who turns raw, me
   - Custom **colour-blind-safe theme**, synced slicers and page navigation.
 </details>
 
-<p align="center"><sub>Built on a synthetic dataset as a personal portfolio project. More projects coming soon.</sub></p>
+<p align="center"><sub>Built on a synthetic dataset as a personal portfolio project.</sub></p>
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/Kanzapatience/marketing-attribution-project"><img src="assets/attribution.svg" alt="Marketing Performance and Attribution: reconciles Google Ads and Meta Ads with 360k real GA4 sessions. Platforms claimed 5.1x ROAS; the store data shows 2.4x. DuckDB, Python and Power BI." width="100%"></a>
+</p>
+
+<details>
+  <summary><b>🗄️ Data engineering &amp; quality</b></summary>
+  <br>
+
+  - Extracted **360,129 real GA4 sessions and 5,357 orders** from BigQuery, and built a seeded generator for matching Google Ads and Meta Ads exports, with every assumption documented.
+  - Built a 3-layer **DuckDB** pipeline (staging → intermediate → star schema) with **17 data tests on every build**: duplicate orders, renamed campaigns, messy UTM tags and text-formatted exports all cleaned.
+  - Recovered the right campaign for **96.9% of tagged ad clicks** (checked against an answer key), and repaired the source of **23,000 self-referral sessions**.
+</details>
+
+<details>
+  <summary><b>🔍 Reconciliation &amp; attribution</b></summary>
+  <br>
+
+  - Showed the platforms claimed **3,477 orders when paid ads drove about 1,655**: Meta's claimed **4.81x ROAS was really 1.78x**, below break-even.
+  - Exposed a YouTube campaign reporting **4.24x ROAS that returned 0.11x**, and a Meta audience with the cheapest clicks in the account that **never paid back its spend**.
+  - Compared **5 attribution models**, including a **Markov chain built from 272,787 journeys**. Retargeting fell from **7.8x to 3.6x** once earlier touches got fair credit.
+</details>
+
+<details>
+  <summary><b>💰 Budget optimisation</b></summary>
+  <br>
+
+  - Fitted **spend-response curves** (Poisson regression with a seasonality control) to find each campaign's **marginal ROAS**, the return on the next dollar.
+  - Built a capped budget optimiser: a **$40k plan beats the $45k actually spent by about $9.8k in profit**, and the requested extra $5k would have *lost* money.
+  - Flagged the client's own budget test as **underpowered and inconclusive** rather than reporting its result, and designed a 4–6 week regional holdout test to replace it.
+</details>
+
+<details>
+  <summary><b>📊 Power BI &amp; client delivery</b></summary>
+  <br>
+
+  - **5-page** report with **~70 DAX measures**, an attribution-model selector and a **what-if budget simulator** with realistic spend ceilings *(report build in progress)*.
+  - A two-page **client memo** in plain language with five actions, each with a dollar impact, plus a portfolio case study.
+</details>
+
+<p align="center"><sub>Real GA4 data (Google's public sample) with simulated ad-platform data, fully documented. More projects coming soon.</sub></p>
 
 <br>
 
