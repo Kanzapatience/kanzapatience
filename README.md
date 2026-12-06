@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/anita-patience-592740387"><img src="https://img.shields.io/badge/Work%20with%20me-LinkedIn-2dd4bf?style=for-the-badge&labelColor=0f1a2b&logo=linkedin&logoColor=2dd4bf" alt="Work with me on LinkedIn"></a>
   <a href="mailto:Anita.analyticss@gmail.com"><img src="https://img.shields.io/badge/Email-Anita.analyticss%40gmail.com-2dd4bf?style=for-the-badge&labelColor=0f1a2b&logo=gmail&logoColor=2dd4bf" alt="Email Anita.analyticss@gmail.com"></a>
+  <a href="https://calendly.com/anita-analyticss/30min"><img src="https://img.shields.io/badge/Book%20a%20call-30%20min-f5b041?style=for-the-badge&labelColor=0f1a2b&logo=calendly&logoColor=f5b041" alt="Book a free 30-minute call"></a>
   <a href="https://github.com/Kanzapatience/Primebank"><img src="https://img.shields.io/badge/Flagship-PrimeBank-f5b041?style=for-the-badge&labelColor=0f1a2b&logo=postgresql&logoColor=f5b041" alt="PrimeBank project"></a>
   <a href="https://github.com/Kanzapatience/marketing-attribution-project"><img src="https://img.shields.io/badge/Latest-Marketing%20Attribution-a78bfa?style=for-the-badge&labelColor=0f1a2b&logo=googleanalytics&logoColor=a78bfa" alt="Marketing attribution project"></a>
   <a href="https://github.com/Kanzapatience?tab=repositories"><img src="https://img.shields.io/badge/Projects-Browse-8fd3a0?style=for-the-badge&labelColor=0f1a2b&logo=github&logoColor=8fd3a0" alt="Repositories"></a>
@@ -18,7 +19,7 @@ I'm **Patience**, a freelance **business intelligence and data analyst**. I help
 
 Every engagement ends with something you can use on Monday: a validated dataset, a Power BI dashboard your team can run, and a plain-language memo with the actions ranked by impact.
 
-- 🤝 **Available for:** freelance projects, audits and short contracts, fully remote
+- 🤝 **Available for:** freelance projects, audits and short contracts, fully remote with clients in any time zone
 - 🏦 **Best fit:** banks, SACCOs, microfinance lenders, fintechs, e-commerce brands and marketing agencies
 - 📈 **Latest work:** a marketing attribution and budget model that reconciles Google Ads, Meta Ads and GA4 to show what paid media really earns
 - 💬 **Ask me about:** credit scorecards, fraud rules, multi-touch attribution, SQL data-quality checks and DAX
@@ -38,14 +39,14 @@ Every engagement ends with something you can use on Monday: a validated dataset,
 
 ## How I work
 
-1. **Free 30-minute call.** We agree on the one or two decisions the analysis needs to support.
+1. **[Free 30-minute call](https://calendly.com/anita-analyticss/30min).** We agree on the one or two decisions the analysis needs to support.
 2. **Fixed-scope proposal.** Clear deliverables, timeline and price before any work starts.
 3. **Data check first.** I profile and validate your data and tell you early if it can't answer the question.
 4. **Handover, not hand-off.** Dashboard, reproducible code, a plain-language memo and a walkthrough with your team.
 
 Your data stays yours: I'm happy to sign an NDA and work inside your own environment.
 
-👉 **Have a question your data should be answering?** Email me at [Anita.analyticss@gmail.com](mailto:Anita.analyticss@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/anita-patience-592740387) with a line about your business and the problem.
+👉 **Have a question your data should be answering?** [Book a free 30-minute call](https://calendly.com/anita-analyticss/30min), email me at [Anita.analyticss@gmail.com](mailto:Anita.analyticss@gmail.com), or [message me on LinkedIn](https://www.linkedin.com/in/anita-patience-592740387) with a line about your business and the problem.
 
 <br>
 
