@@ -1,9 +1,11 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Patience, Business Intelligence and Data Analyst: SQL, Python, Power BI, PostgreSQL, DAX" width="100%">
+  <img src="assets/banner.svg" alt="Anita Patience, Business Intelligence and Data Analyst, founder of Anita Analytics: SQL, Python, Power BI, Excel, BigQuery" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/anita-patience-592740387"><img src="https://img.shields.io/badge/LinkedIn-Connect-2dd4bf?style=for-the-badge&labelColor=0f1a2b&logo=linkedin&logoColor=2dd4bf" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/anita-patience-592740387"><img src="https://img.shields.io/badge/Work%20with%20me-LinkedIn-2dd4bf?style=for-the-badge&labelColor=0f1a2b&logo=linkedin&logoColor=2dd4bf" alt="Work with me on LinkedIn"></a>
+  <a href="mailto:Anita.analyticss@gmail.com"><img src="https://img.shields.io/badge/Email-Anita.analyticss%40gmail.com-2dd4bf?style=for-the-badge&labelColor=0f1a2b&logo=gmail&logoColor=2dd4bf" alt="Email Anita.analyticss@gmail.com"></a>
+  <a href="https://calendly.com/anita-analyticss/30min"><img src="https://img.shields.io/badge/Book%20a%20call-30%20min-f5b041?style=for-the-badge&labelColor=0f1a2b&logo=calendly&logoColor=f5b041" alt="Book a free 30-minute call"></a>
   <a href="https://github.com/Kanzapatience/Primebank"><img src="https://img.shields.io/badge/Flagship-PrimeBank-f5b041?style=for-the-badge&labelColor=0f1a2b&logo=postgresql&logoColor=f5b041" alt="PrimeBank project"></a>
   <a href="https://github.com/Kanzapatience/marketing-attribution-project"><img src="https://img.shields.io/badge/Latest-Marketing%20Attribution-a78bfa?style=for-the-badge&labelColor=0f1a2b&logo=googleanalytics&logoColor=a78bfa" alt="Marketing attribution project"></a>
   <a href="https://github.com/Kanzapatience?tab=repositories"><img src="https://img.shields.io/badge/Projects-Browse-8fd3a0?style=for-the-badge&labelColor=0f1a2b&logo=github&logoColor=8fd3a0" alt="Repositories"></a>
@@ -13,13 +15,40 @@
 
 ## About me
 
-I'm **Patience**, a **business intelligence and data analyst** who turns raw, messy data into validated warehouses, predictive models and Power BI dashboards that answer real business questions. My focus is **credit risk, fraud, customer and marketing analytics**: finding the few numbers that change a decision, and proving they hold up.
+<p align="center"><b>Business Intelligence &amp; Data Analyst | Excel | Power BI | SQL | Python | BigQuery | Credit Risk | Fraud Analytics</b></p>
 
-- 🔍 **Currently:** building out my portfolio, with more projects on the way
+I'm **Anita Patience**, a freelance **business intelligence and data analyst** and founder of **Anita Analytics**. I help lenders, fintechs and online businesses turn messy data into numbers they can trust and decisions they can defend: where credit risk is building up, how much fraud is slipping through, and which marketing spend actually pays back.
+
+Every engagement ends with something you can use on Monday: a validated dataset, a Power BI dashboard your team can run, and a plain-language memo with the actions ranked by impact.
+
+- 🤝 **Available for:** freelance projects, audits and short contracts, fully remote with clients in any time zone
+- 🏦 **Best fit:** banks, SACCOs, microfinance lenders, fintechs, e-commerce brands and marketing agencies
 - 📈 **Latest work:** a marketing attribution and budget model that reconciles Google Ads, Meta Ads and GA4 to show what paid media really earns
-- 🏦 **Flagship:** an end-to-end banking analytics platform covering credit risk, fraud and customer segmentation
-- 💬 **Ask me about:** SQL data-quality checks, credit scorecards, fraud rules, multi-touch attribution and DAX
-- 🤝 **Open to:** business intelligence, data analyst and risk analytics roles
+- 💬 **Ask me about:** credit scorecards, fraud rules, multi-touch attribution, SQL data-quality checks and DAX
+
+<br>
+
+## How I can help
+
+| Service | What you get | Proof |
+|---|---|---|
+| 🏦 **Credit risk review** | Where default risk is concentrated (product, branch, vintage), roll-rate and collections triggers, and an explainable default scorecard with approval cut-offs | [PrimeBank](https://github.com/Kanzapatience/Primebank): one product was 42% of lending but 63% of write-offs; scorecard cuts the bad rate from 12.5% to 9.0% |
+| 🚨 **Fraud rule audit** | A recall and precision check of your current alert rules, new behavioural rules, and a prioritised review queue for the team you already have | [PrimeBank](https://github.com/Kanzapatience/Primebank): existing rules caught 27% of fraud; new rules catch 68% more at 97% precision |
+| 📊 **Marketing attribution audit** | Ad platforms reconciled against GA4 or store orders, true CPA and ROAS per campaign, attribution models compared, and a budget plan based on marginal return | [Attribution project](https://github.com/Kanzapatience/marketing-attribution-project): Meta claimed 4.81x ROAS, the real figure was 1.78x; a $40k plan beats the $45k spent by ~$9.8k profit |
+| 🗄️ **Data cleanup & dashboards** | A tested SQL warehouse or pipeline (PostgreSQL, DuckDB, BigQuery) and a Power BI report with documented DAX measures your team can maintain | Both projects: automated data tests on every build, every row reconciled |
+
+<br>
+
+## How I work
+
+1. **[Free 30-minute call](https://calendly.com/anita-analyticss/30min).** We agree on the one or two decisions the analysis needs to support.
+2. **Fixed-scope proposal.** Clear deliverables, timeline and price before any work starts.
+3. **Data check first.** I profile and validate your data and tell you early if it can't answer the question.
+4. **Handover, not hand-off.** Dashboard, reproducible code, a plain-language memo and a walkthrough with your team.
+
+Your data stays yours: I'm happy to sign an NDA and work inside your own environment.
+
+👉 **Have a question your data should be answering?** [Book a free 30-minute call](https://calendly.com/anita-analyticss/30min), email me at [Anita.analyticss@gmail.com](mailto:Anita.analyticss@gmail.com), or [message me on LinkedIn](https://www.linkedin.com/in/anita-patience-592740387) with a line about your business and the problem.
 
 <br>
 
@@ -81,7 +110,7 @@ I'm **Patience**, a **business intelligence and data analyst** who turns raw, me
   - Custom **colour-blind-safe theme**, synced slicers and page navigation.
 </details>
 
-<p align="center"><sub>Built on a synthetic dataset as a personal portfolio project.</sub></p>
+<p align="center"><sub>Built on a synthetic banking dataset as a portfolio project; the same methods apply to your loan book.</sub></p>
 
 <br>
 
@@ -141,5 +170,5 @@ I'm **Patience**, a **business intelligence and data analyst** who turns raw, me
 <br>
 
 <p align="center">
-  <sub>Thanks for stopping by. Let's find the story in the data. 📊</sub>
+  <sub>Thanks for stopping by. Got a question your data should be answering? <a href="https://www.linkedin.com/in/anita-patience-592740387">Let's talk.</a> 📊</sub>
 </p>
