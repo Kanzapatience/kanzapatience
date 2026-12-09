@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Patience, Business Intelligence and Data Analyst: SQL, Python, Power BI, PostgreSQL, DAX" width="100%">
+  <img src="assets/banner.svg" alt="Anita Patience, Business Intelligence and Data Analyst, founder of Anita Analytics: SQL, Python, Power BI, Excel, BigQuery" width="100%">
 </p>
 
 <p align="center">
@@ -15,7 +15,9 @@
 
 ## About me
 
-I'm **Patience**, a freelance **business intelligence and data analyst**. I help lenders, fintechs and online businesses turn messy data into numbers they can trust and decisions they can defend: where credit risk is building up, how much fraud is slipping through, and which marketing spend actually pays back.
+<p align="center"><b>Business Intelligence &amp; Data Analyst | Excel | Power BI | SQL | Python | BigQuery | Credit Risk | Fraud Analytics</b></p>
+
+I'm **Anita Patience**, a freelance **business intelligence and data analyst** and founder of **Anita Analytics**. I help lenders, fintechs and online businesses turn messy data into numbers they can trust and decisions they can defend: where credit risk is building up, how much fraud is slipping through, and which marketing spend actually pays back.
 
 Every engagement ends with something you can use on Monday: a validated dataset, a Power BI dashboard your team can run, and a plain-language memo with the actions ranked by impact.
 
